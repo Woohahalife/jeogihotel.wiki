@@ -1,1 +1,6 @@
-Welcome to the KDT_BE7_Mini-Project wiki!
+## 🧾Project ERD
+- [[📝Project ERD|📝-Project-ERD]]
+
+## API Documentation
+
+
