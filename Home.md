@@ -11,7 +11,7 @@
 
 회원 | 숙소 | 객실 | 예약 | 평점 | 리뷰 | 객실 가격 | 지역 |
 -- | -- | -- | -- | -- | -- | -- | -- |
-[[📄member]] | [[📄accomodation]] | [[📄room]] | [[📄reservation]] | [[📄rate]] | [[📄review]] | [[📄room_price]] | [[📄location]] |
+[[📄Api Docs ‐ member]] | [[📄Api Docs ‐ accomodation]] | [[📄Api Docs ‐ room]] | [[📄Api Docs ‐ reservation]] | [[📄Api Docs ‐ rate]] | [[📄Api Docs ‐ review]] | [[📄Api Docs ‐ room_price]] | [[📄Api Docs ‐ location]] |
 
 <br/>
 
