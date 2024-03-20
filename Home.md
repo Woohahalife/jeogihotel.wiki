@@ -6,7 +6,7 @@
 ## 📜 API Documentation
 공통 양식 |
 -- | 
-[[📄common]] |
+[[📄Api Docs ‐ common]] |
 
 
 회원 | 숙소 | 객실 | 예약 | 평점 | 리뷰 | 객실 가격 | 지역 |
