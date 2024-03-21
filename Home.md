@@ -20,8 +20,8 @@
 | [[📄Api Docs ‐ rate]] | [[📄Api Docs ‐ review]] | [[📄Api Docs ‐ room_price]] | [[📄Api Docs ‐ location]] |
 <br/>
 
-## 📚 Issue Post
-
+## 📚 Project Post
+- [[Project Posting 바로가기| Project Posting]]
 <br/>
 
 
